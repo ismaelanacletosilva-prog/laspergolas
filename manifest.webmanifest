@@ -1,4 +1,4 @@
-{
+﻿{
  "id": "./",
  "name": "Las Pérgolas",
  "short_name": "Pérgolas",
@@ -9,7 +9,7 @@
  "orientation": "any",
  "lang": "es",
  "background_color": "#ffffff",
- "theme_color": "#111111",
+ "theme_color": "#16181d",
  "icons": [
   {
    "src": "icons/icon-192.png",
